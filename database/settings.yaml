@@ -1,0 +1,4 @@
+default_page: assistant
+process_safety_mode: standard
+refresh_interval_seconds: 10
+theme: light
